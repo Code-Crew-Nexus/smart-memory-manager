@@ -1,0 +1,24 @@
+#1 (Short & Classic)
+Number of tabs in reference string: 7
+Reference string: 0 1 2 0 3 0 4
+Frames allowed: 3
+
+#2 (Medium, with repeats)
+Number of tabs in reference string: 12
+Reference string: 1 2 3 4 2 1 5 6 2 1 2 3
+Frames allowed: 3
+
+#3 (Stress Test)
+Number of tabs in reference string: 15
+Reference string: 7 0 1 2 0 3 0 4 2 3 0 3 2 5 6
+Frames allowed: 4
+
+#4 (Edge Case: All unique)
+Number of tabs in reference string: 6
+Reference string: 0 1 2 3 4 5
+Frames allowed: 3
+
+#5 (Edge Case: All same)
+Number of tabs in reference string: 8
+Reference string: 2 2 2 2 2 2 2 2
+Frames allowed: 3

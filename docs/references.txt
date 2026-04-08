@@ -1,0 +1,6 @@
+Operating System Concepts – Silberschatz, Galvin, Gagne
+Modern Operating Systems – Andrew S. Tanenbaum
+Operating Systems: Internals and Design Principles – William Stallings
+Research papers on page replacement algorithms (FIFO, LRU, Optimal)
+Case study: Chrome browser tab memory management
+Linux kernel documentation on virtual memory
