@@ -1,0 +1,23 @@
+# Build artifacts
+#*.o
+#*.exe
+#*.out
+*.bin
+
+# Logs and results
+*.log
+#/results/*
+#!/results/sample_IO.txt   # keep sample demo output
+
+# OS-specific junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+
+# Backup files
+*~
